@@ -1,0 +1,25 @@
+# Personal data — never commit
+my-profile*.md
+*-profile.private.md
+*.private.*
+profile.local.md
+exports/
+data/
+*.fit
+*.tcx
+*.gpx
+export.xml
+export.zip
+
+# Secrets
+.env
+.env.*
+*token*.json
+*secret*
+credentials*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
