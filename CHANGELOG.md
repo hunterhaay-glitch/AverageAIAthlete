@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1 — 2026-12-02
+- Contribution model: feedback via issues; pull requests disabled (maintainer makes all changes).
+
 ## 1.1.0 — 2026-12-02
 Self-review remediation before public release.
 - Worked example replaced with a fictional composite athlete (no real goals, benchmarks or health details).

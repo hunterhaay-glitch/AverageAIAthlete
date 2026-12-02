@@ -23,7 +23,7 @@ Legend: ✅ tested and working · ⚠️ works with caveats · ❌ doesn't work 
    - the agent claimed it could do something it couldn't (or vice versa),
    - the first report contained anything wrong or made up.
 3. Let the schedule run for at least 3 days.
-4. Report back with the template below (open an issue, or send it to the maintainer). **Don't include personal data** — describe problems, not your numbers.
+4. Report back with the template below (open an issue in this repo). **Don't include personal data** — describe problems, not your numbers.
 
 ```
 AI tool + plan:

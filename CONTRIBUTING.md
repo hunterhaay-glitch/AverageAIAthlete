@@ -18,4 +18,4 @@ Thanks for helping make this better for people in our line of work.
 - This is a personal project, not affiliated with any firm. Keep it that way in anything you add.
 
 ## How
-Open an issue first for anything big; small fixes can go straight to a pull request.
+**Open an issue** with your suggestion, pilot result or correction. Pull requests are turned off: the maintainer makes all changes to this repo, so describe what you'd change (and link a source for any fact) and it will be reviewed for the next update. You're also welcome to fork the repo and adapt it for yourself under the MIT license.
